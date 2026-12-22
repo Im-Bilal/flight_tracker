@@ -1,0 +1,12 @@
+# virtual environment
+trackerenv/
+
+# secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
